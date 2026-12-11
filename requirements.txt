@@ -1,0 +1,15 @@
+PyQt5==5.15.11
+SpeechRecognition>=3.10.4
+PyAudio>=0.2.14
+edge-tts>=6.1.18
+pyttsx3>=2.90
+pygame>=2.6.1
+google-genai>=1.20.0
+pyautogui>=0.9.54
+pyperclip>=1.9.0
+Pillow>=10.4.0
+numpy>=1.26
+psutil>=6.0.0
+screen-brightness-control>=0.23.0
+pyinstaller>=6.10.0
+send2trash>=1.8.3
